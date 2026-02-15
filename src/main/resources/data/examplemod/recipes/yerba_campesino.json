@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    " S ",
+    "AAA"
+  ],
+  "key": {
+    "S": { "item": "minecraft:sugar_cane" },
+    "A": { "item": "minecraft:wheat_seeds" },
+    "B": { "item": "minecraft:dead_bush" }
+  },
+  "result": {
+    "item": "examplemod:yerba_campesino",
+    "count": 1
+  }
+}
+
